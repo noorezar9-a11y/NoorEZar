@@ -1,0 +1,65 @@
+[
+  {
+    "id": "cmjsbroun00yfw9lmzqgbcw40",
+    "name": "Solitaire Ring",
+    "slug": "diamond-solitaire-ring-209",
+    "description": "Experience elegance with our Diamond Solitaire Ring. Handcrafted with precision, this piece from our rings collection is designed to add a touch of sophistication to any outfit. Made with premium materials for lasting shine and durability. Perfect for gifts or a personal treat.",
+    "price": 55000,
+    "comparePrice": null,
+    "stock": 30,
+    "sizes": null,
+    "featured": true,
+    "createdAt": "2025-12-30T08:28:15.097Z",
+    "updatedAt": "2025-12-30T09:33:14.628Z",
+    "categoryId": "cmjsbrntc00y9w9lmidqumizn",
+    "images": [
+      {
+        "id": "cmjse39re0001p001d4wve1co",
+        "url": "/images/Solitaire Ring.png",
+        "productId": "cmjsbroun00yfw9lmzqgbcw40"
+      }
+    ]
+  },
+  {
+    "id": "cmjsbrpp900yjw9lm8e9cchv4",
+    "name": "Band Ring",
+    "slug": "gold-band-ring-168",
+    "description": "Experience elegance with our Gold Band Ring. Handcrafted with precision, this piece from our rings collection is designed to add a touch of sophistication to any outfit. Made with premium materials for lasting shine and durability. Perfect for gifts or a personal treat.",
+    "price": 25000,
+    "comparePrice": null,
+    "stock": 17,
+    "sizes": null,
+    "featured": false,
+    "createdAt": "2025-12-30T08:28:16.221Z",
+    "updatedAt": "2025-12-30T09:33:14.687Z",
+    "categoryId": "cmjsbrntc00y9w9lmidqumizn",
+    "images": [
+      {
+        "id": "cmjse39sp0003p001cm3qjv3c",
+        "url": "/images/Band Ring.png",
+        "productId": "cmjsbrpp900yjw9lm8e9cchv4"
+      }
+    ]
+  },
+  {
+    "id": "cmjsbrprl00ynw9lmjbmd295e",
+    "name": "Stackable Ring",
+    "slug": "silver-stackable-ring-118",
+    "description": "Experience elegance with our Silver Stackable Ring. Handcrafted with precision, this piece from our rings collection is designed to add a touch of sophistication to any outfit. Made with premium materials for lasting shine and durability. Perfect for gifts or a personal treat.",
+    "price": 3500,
+    "comparePrice": null,
+    "stock": 7,
+    "sizes": null,
+    "featured": true,
+    "createdAt": "2025-12-30T08:28:16.305Z",
+    "updatedAt": "2025-12-30T09:33:14.730Z",
+    "categoryId": "cmjsbrntc00y9w9lmidqumizn",
+    "images": [
+      {
+        "id": "cmjse39u00005p001c45ff8na",
+        "url": "/images/Stackable Ring.png",
+        "productId": "cmjsbrprl00ynw9lmjbmd295e"
+      }
+    ]
+  }
+]
